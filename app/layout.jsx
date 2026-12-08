@@ -3,8 +3,55 @@ import "./globals.css";
 import "./responsive.css";
 
 export const metadata = {
-  title: "Sybarites World Cattery · British Shorthair & Longhair Golden · Costa Brava, Spain",
-  description: "Sybarites World Cattery — семейный питомник британских золотых кошек (British Shorthair & British Longhair Golden) на Коста-Брава, Испания. Ответственное разведение, тесты ДНК, родословные WCF."
+  metadataBase: new URL("https://www.sybaritesworld.com"),
+
+  title: {
+    default: "Criadero British Golden en España | Sybarites World Cattery",
+    template: "%s | Sybarites World",
+  },
+
+  description:
+    "Criadero familiar de gatos British Shorthair y British Longhair Golden en Costa Brava, Cataluña, España. Gatitos británicos, cría responsable, pruebas de ADN y pedigrí WCF.",
+
+  applicationName: "Sybarites World Cattery",
+
+  authors: [
+    {
+      name: "Sybarites World Cattery",
+      url: "https://www.sybaritesworld.com",
+    },
+  ],
+
+  creator: "Sybarites World Cattery",
+  publisher: "Sybarites World Cattery",
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+
+  openGraph: {
+    type: "website",
+    locale: "es_ES",
+    siteName: "Sybarites World Cattery",
+    title: "British Golden en España | Sybarites World Cattery",
+    description:
+      "Criadero de gatos British Shorthair y British Longhair Golden en Costa Brava, Cataluña, España.",
+  },
+
+  twitter: {
+    card: "summary",
+    title: "Sybarites World Cattery | British Golden España",
+    description:
+      "Criadero familiar de gatos británicos Golden en Cataluña, España.",
+  },
 };
 
 export default function Layout({ children }) {
